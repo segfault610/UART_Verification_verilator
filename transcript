@@ -1,0 +1,8 @@
+# vsim -c work.tb_uart_directed -do "run -all; quit -f" -gSIM_SPEED=2 
+# Start time: 21:19:17 on Apr 13,2026
+# ** Error: (vsim-3170) Could not find 'tb_uart_directed'.
+#         Searched libraries:
+#             /home/jonny/Desktop/Code/Verilog/UART_Verification/work
+# Error loading design
+# End time: 21:19:17 on Apr 13,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0

@@ -1,0 +1,8 @@
+# vsim -c -sv_seed 1 -l seed_1.log -do "run_random_base.tcl" work.tb_uart_random -gSIM_SPEED=1 
+# Start time: 21:09:49 on Apr 13,2026
+# ** Error: (vsim-3170) Could not find 'tb_uart_random'.
+#         Searched libraries:
+#             /home/jonny/Desktop/Code/Verilog/UART_Verification/sim/work
+# Error loading design
+# End time: 21:09:49 on Apr 13,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
